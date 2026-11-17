@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Liv!
+# 👋 Hi, I'm Bridget!
 
 ### 🏗️ Family Business Owner | 🐧 Linux Tinkerer | 😈 FreeBSD Newbie
 
